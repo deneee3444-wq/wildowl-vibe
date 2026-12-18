@@ -1,7 +1,7 @@
 import os
 import re
 import sys
-
+#
 _CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 if not sys.path or sys.path[0] != _CURRENT_DIR:
     if _CURRENT_DIR in sys.path:
