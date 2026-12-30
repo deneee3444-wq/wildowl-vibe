@@ -78,10 +78,10 @@ class eTemp:
         return ''.join(
             random.SystemRandom().choice(string.ascii_lowercase + string.digits)
             for _ in range(length)
-        ) + '@spamok.com'
+        ) + '@solarflarecorp.com'
 
     def getConfirmLink(self, mail, timeout=35):
-        address = mail.replace('@spamok.com', '')
+        address = mail.replace('@solarflarecorp.com', '')
         for _ in range(timeout):
             try:
                 r = requests.get(f'https://api.spamok.com/v2/EmailBox/{address}', timeout=8)
