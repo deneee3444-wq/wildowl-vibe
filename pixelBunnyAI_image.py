@@ -123,10 +123,10 @@ class eTemp:
         )
 
     def getEmail(self):
-        return self.random_email(15) + '@spamok.com'
+        return self.random_email(15) + '@solarflarecorp.com'
 
     def getConfirmLink(self, mail, timeout=40):
-        address = mail.replace('@spamok.com', '')
+        address = mail.replace('@solarflarecorp.com', '')
         for _ in range(timeout):
             try:
                 r = requests.get(f'https://api.spamok.com/v2/EmailBox/{address}', timeout=8)
